@@ -1,0 +1,27 @@
+package college;
+
+public class Student {
+
+    // public data members (accessible outside the package)
+    public int studentId;
+    public String studentName;
+    public String department;
+
+    // public constructor
+    public Student(int studentId, String studentName, String department) {
+        this.studentId = studentId;
+        this.studentName = studentName;
+        this.department = department;
+    }
+
+    // public method to display details
+    public void display() {
+        System.out.println("Student ID: " + studentId);
+        System.out.println("Student Name: " + studentName);
+        System.out.println("Department: " + department);
+    }
+}
+o/p
+Student ID: 102
+Student Name: Ravi
+Department: IT
